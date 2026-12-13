@@ -1,0 +1,29 @@
+# build output
+/build/
+*.elf
+*.nro
+*.nacp
+*.map
+/release/
+/signin/*.exe
+/host/obj/
+/host/osrsnx-host
+/host/*.out
+/host/*.tar.gz
+/host/zlib/
+/host/src/
+/host/include/
+/host/imgui.ini
+
+# run logs from deploy.sh
+/console.log
+/console-samples.log
+/console-flight.txt
+
+# never commit game files or account data
+*.apk
+jagex_oauth.txt
+
+# retired in 0.4.0
+/osrs_redirect.ps1
+/osrs_console_ip.txt
