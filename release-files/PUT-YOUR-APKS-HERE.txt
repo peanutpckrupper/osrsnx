@@ -1,0 +1,8 @@
+Put these two files from your own Old School RuneScape Android install in
+this folder (sdmc:/switch/osrsnx/):
+
+    base.apk
+    split_config.arm64_v8a.apk
+
+osrsnx does not include any part of the game. See README.txt for how to
+copy them off your Android phone.
